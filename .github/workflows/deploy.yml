@@ -18,11 +18,11 @@ concurrency:
 
 jobs:
   deploy:
+    runs-on: ubuntu-latest
+
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-
-    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
@@ -30,20 +30,16 @@ jobs:
 
       - name: Verify website files
         run: |
-          if [ ! -f extracted/index.html ]; then
-            echo "ERROR: extracted/index.html not found!"
-            echo "Check the extracted folder structure."
-            find extracted -maxdepth 3 -type f | head -80
-            exit 1
-          fi
+          test -f extracted/papilune.com/index.html
 
       - name: Disable Jekyll
-        run: touch extracted/.nojekyll
+        run: |
+          touch extracted/papilune.com/.nojekyll
 
       - name: Upload website
         uses: actions/upload-pages-artifact@v4
         with:
-          path: extracted
+          path: extracted/papilune.com
 
       - name: Deploy to GitHub Pages
         id: deployment
