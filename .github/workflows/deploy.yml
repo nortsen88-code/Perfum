@@ -1,0 +1,50 @@
+
+name: Deploy PAPILUNE to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify website files
+        run: |
+          if [ ! -f extracted/index.html ]; then
+            echo "ERROR: extracted/index.html not found!"
+            echo "Check the extracted folder structure."
+            find extracted -maxdepth 3 -type f | head -80
+            exit 1
+          fi
+
+      - name: Disable Jekyll
+        run: touch extracted/.nojekyll
+
+      - name: Upload website
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: extracted
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
