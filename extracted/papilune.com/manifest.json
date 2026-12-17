@@ -1,0 +1,290 @@
+{
+  "createdAt": "2026-12-17T10:44:43.225Z",
+  "quality": {
+    "requestedPageSaved": true,
+    "missingAssets": 6,
+    "brokenLocalRefs": 0,
+    "offlineTest": "not_performed",
+    "structuralStatus": "partial",
+    "evaluationStage": "before_zip_close",
+    "zipClosed": false,
+    "finalization": "pending"
+  },
+  "automaticContentCheck": "Known blocked responses plus bounded JavaScript rendered-content checks on up to three pages; controls are not automatically exercised",
+  "requestedUrl": "https://www.papilune.com/",
+  "finalUrl": "https://www.papilune.com/",
+  "pageOutcomes": [],
+  "omittedPageOutcomes": 0,
+  "scope": "Homepage and entered address, then same-host links and sitemaps",
+  "zipasiteBanner": true,
+  "queryStrings": "Omitted from this report; saved page content may still contain original addresses",
+  "offlineTest": "Not performed automatically",
+  "scriptMode": "Original scripts where supported; homepage GTM retained",
+  "cookieNoticeCapture": "Original HTML only; JavaScript-created notices may stay on the live site",
+  "pages": [
+    {
+      "url": "https://www.papilune.com/",
+      "file": "index.html",
+      "title": "PAPILUNE | Parfums de niche en Algérie – PIETRA Limited Edition",
+      "dynamicCheck": {
+        "available": true,
+        "settled": true,
+        "visibleTextLength": 2319,
+        "controlCount": 24,
+        "loadingOnly": false,
+        "empty": false
+      }
+    },
+    {
+      "url": "https://www.papilune.com/about.html",
+      "file": "about-01739d76.html",
+      "title": "PAPILUNE | قصة دار العطور ومجموعة PIETRA"
+    },
+    {
+      "url": "https://www.papilune.com/stories.html",
+      "file": "stories-24131762.html",
+      "title": "PAPILUNE — Stories, Founder & The Old Money Collection",
+      "dynamicCheck": {
+        "available": true,
+        "settled": true,
+        "visibleTextLength": 4707,
+        "controlCount": 8,
+        "loadingOnly": false,
+        "empty": false
+      }
+    },
+    {
+      "url": "https://www.papilune.com/stories",
+      "file": "stories-e988d26b.html",
+      "title": "PAPILUNE — Stories, Founder & The Old Money Collection",
+      "dynamicCheck": {
+        "available": true,
+        "settled": true,
+        "visibleTextLength": 4707,
+        "controlCount": 8,
+        "loadingOnly": false,
+        "empty": false
+      }
+    },
+    {
+      "url": "https://www.papilune.com/about",
+      "file": "about-00e27df7.html",
+      "title": "PAPILUNE | قصة دار العطور ومجموعة PIETRA"
+    }
+  ],
+  "assets": [
+    {
+      "url": "https://www.papilune.com/assets/papilune-logo.png",
+      "file": "assets/8023cdc49312b9d0-papilune-logo.png",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/store-v10.css",
+      "file": "assets/8e8c62894624ce53-store-v10.css",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/locations.js",
+      "file": "assets/a05678b4642c0cc2-locations.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/store-v10.js",
+      "file": "assets/11b96ed14fb38b49-store-v10.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/feroce-tata-panther-leopard.webp",
+      "file": "assets/f02cb6e14d6e3f15-feroce-tata-panther-leopard.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-altomare50.webp",
+      "file": "assets/480ae06e1d125210-v6-altomare50.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-pesca50.webp",
+      "file": "assets/3679a1afe8920299-v6-pesca50.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-feroce50.webp",
+      "file": "assets/7eef7771e62ab2c5-v6-feroce50.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-tata50.webp",
+      "file": "assets/c21a1e63bc6704fd-v6-tata50.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-panther.webp",
+      "file": "assets/44673a3042cceb4c-v6-panther.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-leopard-new.webp",
+      "file": "assets/04e73bfabae3cae8-v6-leopard-new.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-collection.webp",
+      "file": "assets/ea87ca5493a92d8e-v6-collection.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/feroce-heritage-v11.webp",
+      "file": "assets/0b26f226883d517a-feroce-heritage-v11.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/victorian_castle_bg.webp",
+      "file": "assets/351d4fd114f2766f-victorian_castle_bg.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/pietra_feroce_label.webp",
+      "file": "assets/1f761610ad7fa970-pietra_feroce_label.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/pietra_tata_label.webp",
+      "file": "assets/3127193242413b08-pietra_tata_label.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/pietra_tutto_passa_label.webp",
+      "file": "assets/c8f88c857fada9c9-pietra_tutto_passa_label.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/og-pietra.jpg",
+      "file": "assets/dffef30c5f2c7336-og-pietra.jpg",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/pietra_altomare_label.webp",
+      "file": "assets/bb1c475f8b279ca5-pietra_altomare_label.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/pietra_pesca_label.webp",
+      "file": "assets/28925f70c637618c-pietra_pesca_label.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/vanelia.webp",
+      "file": "assets/3de4c9c342258a6d-vanelia.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/cerisa.webp",
+      "file": "assets/76dae03463ea1e3a-cerisa.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/bois.webp",
+      "file": "assets/e2d5a3aa7f9ddf42-bois.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/amberon.webp",
+      "file": "assets/44b7bfe76211356d-amberon.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/vanelia_beach.webp",
+      "file": "assets/d263ace396401d7f-vanelia_beach.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/feroce-character.webp",
+      "file": "assets/949881e3c0179219-feroce-character.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/tata-character.webp",
+      "file": "assets/ddb7727dc4517ee1-tata-character.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/cerisa_model.webp",
+      "file": "assets/4ae646668904dc6a-cerisa_model.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/cerisa_ad.webp",
+      "file": "assets/1316a954a7a85b00-cerisa_ad.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/bois_art.webp",
+      "file": "assets/f3d454d431cd71da-bois_art.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/founder.png",
+      "file": "assets/f8c7c5ada1ce7e6d-founder.jpg",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/music.mp3",
+      "file": "assets/c4d72bdc299689fa-music.mp3",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/site.v5.js",
+      "file": "assets/319f57c20b2182aa-site.v5.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/v6-feroce-mafia.webp",
+      "file": "assets/07dceee3c7b03ccf-v6-feroce-mafia.webp",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/assets/feroce-heritage-v11.webp",
+      "file": "assets/0816357675c29bd6-feroce-heritage-v11.webp",
+      "saved": false
+    },
+    {
+      "url": "https://www.papilune.com/assets/.webp",
+      "file": "assets/0ad03c0b7b8eaf55-.webp",
+      "saved": false
+    },
+    {
+      "url": "https://challenges.cloudflare.com/turnstile/v0/api.js",
+      "file": "assets/853045b4b18dfcea-api.js",
+      "saved": true
+    },
+    {
+      "url": "https://www.papilune.com/assets/assets/vanelia.webp",
+      "file": "assets/9afd833320852341-vanelia.webp",
+      "saved": false
+    },
+    {
+      "url": "https://www.papilune.com/assets/assets/cerisa.webp",
+      "file": "assets/4c30a16422c19356-cerisa.webp",
+      "saved": false
+    },
+    {
+      "url": "https://www.papilune.com/assets/assets/bois.webp",
+      "file": "assets/a21516baf9840aee-bois.webp",
+      "saved": false
+    },
+    {
+      "url": "https://www.papilune.com/assets/assets/amberon.webp",
+      "file": "assets/96a62497e91cd141-amberon.webp",
+      "saved": false
+    }
+  ],
+  "issues": [
+    "https://www.papilune.com/assets/assets/feroce-heritage-v11.webp · The website returned HTTP 404.",
+    "https://www.papilune.com/assets/.webp · The website returned HTTP 404.",
+    "https://www.papilune.com/assets/assets/vanelia.webp · The website returned HTTP 404.",
+    "https://www.papilune.com/assets/assets/cerisa.webp · The website returned HTTP 404.",
+    "https://www.papilune.com/assets/assets/bois.webp · The website returned HTTP 404.",
+    "https://www.papilune.com/assets/assets/amberon.webp · The website returned HTTP 404."
+  ]
+}
